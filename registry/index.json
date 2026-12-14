@@ -1,0 +1,124 @@
+{
+  "churn": [
+    {
+      "name": "churn",
+      "version": 1,
+      "stage": "archived",
+      "metrics": {
+        "roc_auc": 0.7399744824611846,
+        "roc_auc_std": 0.012920308338459072,
+        "pr_auc": 0.3790174006404966,
+        "f1": 0.39918362490515097,
+        "brier": 0.20625490039812266
+      },
+      "params": {
+        "algorithm": "logreg",
+        "n_train": 4500,
+        "python": "3.12.1",
+        "platform": "Windows"
+      },
+      "feature_names": [
+        "tenure_months",
+        "monthly_charges",
+        "total_charges",
+        "avg_charge_per_month",
+        "support_tickets_90d",
+        "tickets_per_month",
+        "logins_30d",
+        "engagement_drop",
+        "has_contract",
+        "payment_failures_90d",
+        "discount_pct",
+        "nps"
+      ],
+      "dataset_hash": "6600bd79a881f9b3",
+      "artifact_hash": "0183e1213ce6f0d9",
+      "created_at": 1797014975.545707,
+      "parent_version": null,
+      "tags": {
+        "quarter": "Q1",
+        "selected_from": "logreg,random_forest,hist_gbm"
+      }
+    },
+    {
+      "name": "churn",
+      "version": 2,
+      "stage": "production",
+      "metrics": {
+        "roc_auc": 0.7651764179511498,
+        "roc_auc_std": 0.017548584147319773,
+        "pr_auc": 0.389668961679092,
+        "f1": 0.4172780216057085,
+        "brier": 0.19733370933996383
+      },
+      "params": {
+        "algorithm": "logreg",
+        "n_train": 6000,
+        "python": "3.12.1",
+        "platform": "Windows"
+      },
+      "feature_names": [
+        "tenure_months",
+        "monthly_charges",
+        "total_charges",
+        "avg_charge_per_month",
+        "support_tickets_90d",
+        "tickets_per_month",
+        "logins_30d",
+        "engagement_drop",
+        "has_contract",
+        "payment_failures_90d",
+        "discount_pct",
+        "nps"
+      ],
+      "dataset_hash": "6854409c0ffe12dd",
+      "artifact_hash": "d22d51cd6b6b3c5c",
+      "created_at": 1797014999.5698433,
+      "parent_version": 1,
+      "tags": {
+        "quarter": "Q2",
+        "selected_from": "logreg,random_forest,hist_gbm"
+      }
+    },
+    {
+      "name": "churn",
+      "version": 3,
+      "stage": "archived",
+      "metrics": {
+        "roc_auc": 0.6756258234519104,
+        "roc_auc_std": 0.05670800453584494,
+        "pr_auc": 0.36332787607112316,
+        "f1": 0.2868016194331983,
+        "brier": 0.1238180679615303
+      },
+      "params": {
+        "algorithm": "random_forest",
+        "n_train": 400,
+        "python": "3.12.1",
+        "platform": "Windows"
+      },
+      "feature_names": [
+        "tenure_months",
+        "monthly_charges",
+        "total_charges",
+        "avg_charge_per_month",
+        "support_tickets_90d",
+        "tickets_per_month",
+        "logins_30d",
+        "engagement_drop",
+        "has_contract",
+        "payment_failures_90d",
+        "discount_pct",
+        "nps"
+      ],
+      "dataset_hash": "1c7f2adaade763e6",
+      "artifact_hash": "8d19e0d6f20fbc72",
+      "created_at": 1797015018.251418,
+      "parent_version": 2,
+      "tags": {
+        "quarter": "Q3-small",
+        "selected_from": "logreg,random_forest,hist_gbm"
+      }
+    }
+  ]
+}
